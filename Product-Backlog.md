@@ -1,5 +1,5 @@
-|PBI|Sprint|Done|
-|---|------|----|
+|PBI|Sprint|
+|---|------|
 |Som en nykomling till spelet vill jag få instruktioner för hur spelet går till så att jag förstår hur spelet går till och vad jag ska göra.| Sprint 1|
 |Som en spelare vill jag kunna spela och få 3 i rad för att vinna min första vinst.| Sprint 1|
 |Som en spelare vill jag kunna se mitt kapital av spelvalutan så att jag kan spara/ spendera den efter önskemål.| Sprint 1|
