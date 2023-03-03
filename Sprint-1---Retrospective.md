@@ -1,4 +1,4 @@
-## Börja:
+## Börja
 * Ses på plats.
 * Push oftare.
 * Kommunicera fram upptäckta problem etc oftare.
@@ -7,10 +7,10 @@
 * Ha Daily Scrums.
 * Nyttja förklarande variabler och konstanter i koden. T.ex. "width" istället för "w" ;)
 
-## Sluta:
+## Sluta
 * Pusha så sällan.
 * Sluta använda förkortningar för variabler och konstanter i koden.
 
-## Fortsätta:
+## Fortsätta
 * Hjälpa varandra.
 * Yttra våra åsikter och ta konversationer kring dem.
