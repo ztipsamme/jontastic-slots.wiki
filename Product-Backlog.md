@@ -29,3 +29,4 @@
 |Som en spelare vill jag direkt kunna förstå vad och vart mitt kampital är så att jag kan ta beslut därefter.|Sprint 2| |
 |Som en spelare vill jag att mit vunna kapital adderas till det intjänade kapitalet på under 2sek så att jag kan fortsätta spela direkt.|Sprint 2| |
 |Som en spelare vill jag kunna öka/sänka min insats ultrasnabbt så att jag hinner spela klart på min resa till jobbet.|Sprint 2| |
+|Som en spelare vill jag omfamnas av spelet både visuelt och med audio för en komplett tillfredsställdhet.|Sprint 2| |
