@@ -1,4 +1,4 @@
-##Börja
+## Börja
 * Faktiskt använda Sprint backlogen.
 * Ses på plats, testa ses i Kungälv.
 * Ha Daily Scrums.
