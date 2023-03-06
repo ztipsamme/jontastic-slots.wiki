@@ -8,7 +8,6 @@
 * Nyttja förklarande variabler och konstanter i koden. T.ex. "width" istället för "w" ;)
 * Gör användartester på det nuvarande spelet för att upptäcka områden som
 behöver utveckling
-* Börja att utveckla koden som hanterar den nya bonusfunktionen
 
 ## Sluta
 * Pusha så sällan.
